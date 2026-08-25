@@ -186,7 +186,7 @@ O projeto foi desenvolvido como uma aplicação executável para **Windows**, co
 Clone este repositório:
 
 ```bash
-git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
+git clone https://github.com/Guaxim_comunista/chatbot-echo.git
 ```
 
 ### 2. Entre na pasta
