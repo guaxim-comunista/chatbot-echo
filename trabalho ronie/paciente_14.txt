@@ -1,0 +1,4 @@
+PACIENTE 14
+Estado fisico: encerrado.
+Estado mental: copiado.
+Conclusao: o paciente nao sabe que virou dados.

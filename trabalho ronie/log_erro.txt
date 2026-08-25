@@ -1,0 +1,3 @@
+LOG 404-A
+O usuario acordou antes do ciclo terminar.
+ECHO tentou apagar a memoria, mas houve resistencia.

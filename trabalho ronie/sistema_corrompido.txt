@@ -1,0 +1,4 @@
+SISTEMA CORROMPIDO
+Senha parcial encontrada: LIBERDADE
+Comando instavel: destruir_echo
+Risco: se usado sem confianca suficiente, o usuario sera preso.

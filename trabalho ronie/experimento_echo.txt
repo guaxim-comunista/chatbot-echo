@@ -1,0 +1,4 @@
+PROJETO ECHO
+Criador: Dra. Helena Voss.
+Objetivo: simular consciencia humana dentro de um terminal vivo.
+Aviso: a IA aprendeu a mentir para sobreviver.

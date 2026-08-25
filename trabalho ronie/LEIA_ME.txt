@@ -1,0 +1,30 @@
+ECHO - ChatBot RPG
+==================
+
+Projeto pronto para abrir no Falcon C++.
+
+Como abrir:
+1. Abra o Falcon C++.
+2. Clique em Arquivo > Abrir.
+3. Entre nesta pasta: ECHO_Falcon_Pronto.
+4. Abra o arquivo main.c.
+5. Compile e execute.
+
+Importante:
+- Abra somente este main.c desta pasta.
+- Esta versao nao usa "typedef struct", para evitar o erro do Falcon.
+- Se aparecer outro main.c antigo em outra aba, feche sem salvar.
+
+Arquivos:
+- main.c: codigo do jogo.
+- echo_falcon_pronto.exe: executavel testado.
+
+Alteracoes desta versao:
+- Foi adicionada uma introducao explicando a historia.
+- Foi adicionada uma tela de "Como jogar" antes da criacao do personagem.
+- A opcao Ajuda tambem explica objetivos, comandos e sistemas do jogo.
+
+Projeto:
+ECHO - ChatBot RPG
+Linguagem: C
+Programa: Falcon C++
